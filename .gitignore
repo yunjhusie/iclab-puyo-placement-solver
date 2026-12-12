@@ -1,0 +1,17 @@
+# Simulation, coverage, and synthesis outputs
+*.fsdb
+*.vcd
+*.log
+*.sdf
+*.ddc
+*.svf
+simv*
+csrc/
+INCA_libs/
+xcelium.d/
+cov_work/
+verdiLog/
+novas*
+Netlist/
+Report/
+alib-52/
